@@ -4,10 +4,6 @@
 
 ### Heading 3
 
-|col1|col2|col3|
-|---|---|---|
-|col1 text|col2 text|col3 text|
-
 |information type|description|
 |---|---|
 |Concept|Use it to provide conetpual information, answers the question "what is this"|
